@@ -45,6 +45,16 @@ jobs:
       - name: Get Flutter Dependencies
         run: flutter pub get
 
+      - name: Run Flutter Tests
+        run: flutter test --coverage
+
+      - name: Upload Coverage
+        uses: actions/upload-artifact@v4
+        with:
+          name: flutter-coverage
+          path: coverage/lcov.info
+          if-no-files-found: error
+
       - name: Upgrade Flutter Dependencies
         run: flutter pub upgrade
 

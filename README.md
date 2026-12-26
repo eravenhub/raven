@@ -49,5 +49,22 @@ The earlier way of translating using [SimplyTranslate](https://simplytranslate.o
 ## Contributing
 All contributions are welcome! Please read [contributing.md](https://github.com/ksh-b/raven/blob/master/contributing.md) if you are interested.
 
+## Tests
+
+Run the full deterministic test suite:
+
+```sh
+flutter test
+```
+
+Collect LCOV coverage locally:
+
+```sh
+flutter test --coverage
+```
+
+Coverage is written to `coverage/lcov.info`. CI uploads the same report as a
+`flutter-coverage` artifact.
+
 ## License
 GNU GPLv3

@@ -1,0 +1,4 @@
+enum ArticleTag {
+  bookmarked,
+  saved,
+}

@@ -2,62 +2,69 @@ name: raven
 description: "News aggregator"
 publish_to: 'none'
 
-version: 1.0.0-alpha+220
+version: 1.0.0+300
 
 environment:
-  sdk: '>=3.2.1 <4.0.0'
+  sdk: ^3.11.0-139.0.dev
 
 dependencies:
-  cached_network_image: ^3.4.1
-  connectivity_plus: ^6.1.4
-  dart_rss: ^3.0.3
-  device_info_plus: ^11.4.0
-  dio: ^5.8.0+1
-  http_cache_hive_store: ^5.0.1
-  pretty_dio_logger: ^1.4.0
-  dio_smart_retry: ^7.0.1
-  dynamic_color: ^1.7.0
+  cached_network_image: ^4.0.5
+  crypto: ^3.0.7
+  ddgs: ^0.3.2
+  dynamic_color: ^1.8.1
+  dio: ^5.9.2
+  dio_cache_interceptor: ^4.0.5
+  file_selector: ^1.0.3
   flutter:
     sdk: flutter
-
-  flutter_html: ^3.0.0
-  hive_ce: ^2.11.2
-  hive_ce_flutter: ^2.3.1
-  html: ^0.15.6
-  intl: ^0.19.0
-  package_info_plus: ^8.3.0
-  share_plus: ^10.1.4
-  url_launcher: ^6.3.1
-  path_provider: ^2.1.5
-  visibility_detector: ^0.4.0+2
-  shimmer: ^3.0.0
-  provider: ^6.1.5
-  json_annotation: ^4.9.0
-  permission_handler: ^12.0.0+1
-  archive: ^4.0.7
-  json_path: ^0.7.5
-  file_picker: ^10.1.9
-  flutter_svg: ^2.1.0
-  dio_cache_interceptor: ^4.0.3
-  google_mlkit_translation: ^0.13.0
-  google_mlkit_language_id: ^0.13.0
+  flutter_localization: ^1.0.0
+  flutter_riverpod: ^3.2.1
+  go_router: ^18.1.1
+  google_fonts: ^9.0.0
+  hive_ce_flutter: ^2.3.4
+  http_cache_hive_store: ^5.0.2
+  intl: ^0.20.2
+  html: ^0.15.7
   klaws:
-    git:
-      url: https://github.com/ksh-b/klaws.git
-      ref: master
-  external_path: ^2.2.0
+    path: /home/kshib/StudioProjects/klaws/
+#    git:
+#      url: https://github.com/ksh-b/klaws.git
+#      ref: master
+  material_color_utilities: ^0.13.0
+  path: ^1.9.1
+  path_provider: ^2.1.5
+  permission_handler: ^13.0.2
+  rss_dart: ^1.0.14
+  share_plus: ^13.3.1
+  timezone: ^0.11.2
+  url_launcher: ^6.3.2
+  material_ui: ^1.5.0
 
+
+  cupertino_ui: any
+  riverpod_annotation: any
+  flutter_widget_from_html: ^0.18.0
+  flutter_local_notifications: ^23.0.4
 dev_dependencies:
-  build_runner: ^2.4.15
+#  build_runner: ^2.4.15
   flutter_test:
     sdk: flutter
-
-  flutter_lints: ^5.0.0
-  hive_ce_generator: ^1.9.1
-  json_serializable: ^6.9.5
+#
+#  flutter_lints: ^5.0.0
+#  json_serializable: ^6.9.5
   flutter_launcher_icons: ^0.14.3
-  test: ^1.26.2
-  lints: ^5.1.1
+#  test: ^1.26.3
+  lints: ^6.1.0
+#  riverpod_lint: ^3.0.3
+#  custom_lint: ^0.8.1
+  build_runner: ^2.16.2
+  hive_ce_generator: ^1.11.0
+  riverpod_generator: ^4.0.3
 
 flutter:
   uses-material-design: true
+  generate: true
+
+analyzer:
+  plugins:
+    - custom_lint

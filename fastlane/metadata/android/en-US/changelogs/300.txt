@@ -1,0 +1,4 @@
+Redesign of the application.
+
+Earlier the application had inbuilt extractors which would have needed to be updated every time a new website was added or an existing one changed its structure.
+Now, the application uses a more flexible approach that allows users to define their own extraction rules, making it easier to adapt to changes in websites without requiring updates to the app itself.
