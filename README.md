@@ -1,16 +1,12 @@
 # raven
-
-News Reader
+Newsreader
 
 This app uses APIs and web scraping to fetch news articles.
-
-## NOTE
-If you are installing 1.0.0 please read [Status](#status) and [Anti Feature](#anti-feature) first. You can try out the latest build from Github actions.
 
 ## Features
 - Multiple sources
 - Category selection
-- Translation
+- Translation (needs LibreTranslate instance)
 - No ads / paywalls
 
 

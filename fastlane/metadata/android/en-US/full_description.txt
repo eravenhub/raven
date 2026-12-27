@@ -1,6 +1,6 @@
 Features:
 
 - Multiple sources
-- Category selection for source
-- Translation
-- No ads
+- Category selection
+- Translation (needs LibreTranslate instance)
+- No ads / paywalls
