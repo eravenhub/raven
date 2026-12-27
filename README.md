@@ -39,7 +39,7 @@ Due to multiple requests for including various sources directly within the app, 
 For a quick start on adding and managing your own sources, please refer to guide in [klaws](https://github.com/eravenhub/klaws/blob/master/docs/source-json.md). Please do not create further issues for adding new sources. If you have any questions feel free to reach out.
 
 ## Contributing
-All contributions are welcome! Please read [contributing.md](https://github.com/ksh-b/raven/blob/master/contributing.md) if you are interested.
+All contributions are welcome! Looking for maintainers to help with the project.
 
 ## Tests
 
