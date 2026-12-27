@@ -26,10 +26,9 @@ dependencies:
   intl: ^0.20.2
   html: ^0.15.7
   klaws:
-    path: /home/kshib/StudioProjects/klaws/
-#    git:
-#      url: https://github.com/ksh-b/klaws.git
-#      ref: master
+    git:
+      url: https://github.com/eravenhub/klaws.git
+      ref: master
   material_color_utilities: ^0.13.0
   path: ^1.9.1
   path_provider: ^2.1.5
