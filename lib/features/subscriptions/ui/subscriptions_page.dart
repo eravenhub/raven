@@ -242,7 +242,7 @@ class _SubscriptionsPageState extends ConsumerState<SubscriptionsPage> {
   }
 
   Future<void> _openExamples() async {
-    final url = Uri.parse('https://github.com/raven-repo');
+    final url = Uri.parse('https://github.com/eravenhub/sources');
     if (!await launchUrl(url)) {
       AppLogger.error('Could not launch examples URL', source: 'subscriptions');
       throw Exception('Could not launch $url');

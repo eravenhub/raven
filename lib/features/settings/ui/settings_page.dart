@@ -24,6 +24,7 @@ import 'package:raven/features/subscriptions/repository/source_refresh.dart';
 import 'package:raven/hive/boxes.dart';
 import 'package:raven/routing/routes.dart';
 import 'package:share_plus/share_plus.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 class SettingsPage extends ConsumerStatefulWidget {
   const SettingsPage({super.key});
@@ -558,7 +559,14 @@ class _SettingsPageState extends ConsumerState<SettingsPage> {
               child: Text("Open Source Licences"),
               icon: Icon(Icons.copyright),
             ),
-            ListTile(title: Text("Contribute"), leading: Icon(Icons.code)),
+            ListTile(title: Text("Contribute"), leading: Icon(Icons.code),
+            onTap: () async {
+              var url = Uri.parse('https://github.com/eravenhub/raven');
+              if (!await launchUrl(url)) {
+                AppLogger.error('Could not launch examples URL', source: 'settings');
+                throw Exception('Could not launch $url');
+              }
+            }),
           ],
         ),
       ),
